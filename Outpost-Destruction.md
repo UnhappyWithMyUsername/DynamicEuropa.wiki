@@ -1,4 +1,3 @@
-# Outpost Destruction
 _This feature requires "Destructible Outposts" to be enabled in the server settings!_
 
 DynamicEuropa allows you to destroy any station on the map. There are 2 types of outpost destruction:
